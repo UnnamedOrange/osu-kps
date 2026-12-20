@@ -5,7 +5,7 @@
  * @version 1.0.0
  * @date 2023-08-02
  *
- * @copyright Copyright (c) UnnamedOrange. Licensed under the MIT License.
+ * @copyright Copyright (c) UnnamedOrange. Licensed under MITNC-1.0.
  * See the LICENSE file in the repository root for full license text.
  */
 
